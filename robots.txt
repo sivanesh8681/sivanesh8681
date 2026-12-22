@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sivaneshportfoliofinal.vercel.app/sitemap.xml
